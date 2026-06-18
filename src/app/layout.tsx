@@ -4,6 +4,7 @@ import './globals.css';
 import { Tajawal, Inter } from 'next/font/google';
 import { Metadata, Viewport } from 'next';
 import Footer from '@/Components/Layout/Footer';
+import { Analytics } from '@vercel/analytics/next';
 
 // تظبيط الخط العربي
 const tajawal = Tajawal({
@@ -168,6 +169,7 @@ export default function RootLayout({
           </main>
           <Footer />
         </LanguageProvider>
+        <Analytics />
       </body>
     </html>
   );
